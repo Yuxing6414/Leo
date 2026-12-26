@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?fileVersion 4.0.0?>
+<cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+  <storageModule moduleId="org.eclipse.cdt.core.settings">
+    <cconfiguration id="weather.make.debug">
+      <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="weather.make.debug" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+        <externalSettings/>
+        <extensions>
+          <extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+          <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+          <extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+        </extensions>
+      </storageModule>
+      <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        <configuration artifactName="weather" buildProperties="" id="weather.make.debug" name="Debug" parent="org.eclipse.cdt.build.core.emptycfg">
+          <folderInfo id="weather.make.debug.root" name="/" resourcePath="">
+            <toolChain id="cdt.managedbuild.toolchain.gnu.cross.base.weather" name="Cross GCC" superClass="cdt.managedbuild.toolchain.gnu.cross.base">
+              <option id="cdt.managedbuild.option.gnu.cross.prefix.weather" name="Prefix" superClass="cdt.managedbuild.option.gnu.cross.prefix" value="arm-none-eabi-" valueType="string"/>
+              <targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF" id="weather.make.platform" osList="all" superClass="cdt.managedbuild.targetPlatform.gnu.cross"/>
+              <builder autoBuildTarget="all" buildPath="${workspace_loc:/frdm-kl05z-weather}" cleanBuildTarget="clean" command="make" enableAutoBuild="false" enableCleanBuild="true" enableFullBuild="true" enabledIncrementalBuild="true" id="weather.make.builder" incrementalBuildTarget="all" keepEnvironmentInBuildfile="false" managedBuildOn="false" name="GNU Make Builder" superClass="cdt.managedbuild.builder.gnu.cross"/>
+              <tool id="cdt.managedbuild.tool.gnu.cross.c.compiler.weather" name="Cross GCC Compiler" superClass="cdt.managedbuild.tool.gnu.cross.c.compiler">
+                <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.weather" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+              </tool>
+            </toolChain>
+          </folderInfo>
+          <sourceEntries>
+            <entry excluding="build|ide" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+          </sourceEntries>
+        </configuration>
+      </storageModule>
+    </cconfiguration>
+  </storageModule>
+  <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+    <project id="frdm-kl05z-weather.null" name="frdm-kl05z-weather"/>
+  </storageModule>
+  <storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+</cproject>

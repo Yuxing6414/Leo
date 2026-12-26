@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <fileVersion>2</fileVersion>
+  <configuration>
+    <name>Debug</name>
+    <toolchain><name>ARM</name></toolchain>
+    <debug>1</debug>
+    <settings>
+      <name>C-SPY</name>
+      <archiveVersion>2</archiveVersion>
+      <data>
+        <version>28</version>
+        <wantNonLocal>1</wantNonLocal>
+        <debug>1</debug>
+        <option><name>CInput</name><state>1</state></option>
+        <option><name>RunToEnable</name><state>1</state></option>
+        <option><name>RunToName</name><state>main</state></option>
+        <option><name>OCDynDriverList</name><state>CMSISDAP_ID</state></option>
+        <option><name>OCDownloadSuppressDownload</name><state>0</state></option>
+        <option><name>OCDownloadVerifyAll</name><state>1</state></option>
+        <option><name>UseFlashLoader</name><state>1</state></option>
+        <option><name>OverrideDefFlashBoard</name><state>0</state></option>
+      </data>
+    </settings>
+    <settings>
+      <name>CMSISDAP_ID</name>
+      <archiveVersion>2</archiveVersion>
+      <data>
+        <version>4</version>
+        <wantNonLocal>1</wantNonLocal>
+        <debug>1</debug>
+        <option><name>CMSISDAPInterfaceRadio</name><state>1</state></option>
+        <option><name>CMSISDAPResetList</name><state>10</state></option>
+      </data>
+    </settings>
+  </configuration>
+</project>

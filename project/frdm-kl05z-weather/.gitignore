@@ -1,0 +1,11 @@
+/build/
+/ide/iar/settings/
+/ide/iar/Debug/
+/ide/iar/Release/
+/ide/iar/*.ewt
+/ide/iar/*.dep
+/ide/iar/*.ewd.bak
+/ide/keil/Objects/
+/ide/keil/Listings/
+/ide/keil/*.uvguix.*
+/ide/keil/*.uvoptx

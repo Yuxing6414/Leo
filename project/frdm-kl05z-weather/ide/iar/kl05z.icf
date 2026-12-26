@@ -1,0 +1,15 @@
+define memory mem with size = 4G;
+define region ROM_region = mem:[from 0x00000410 to 0x00007fff];
+define region RAM_region = mem:[from 0x1ffffc00 to 0x200007ff];
+define region STACK_region = mem:[from 0x20000800 to 0x20000bff];
+define block CSTACK with alignment = 8, size = 0x400 { };
+define block HEAP with alignment = 8, size = 0x100 { };
+
+initialize by copy { readwrite, section .textrw };
+do not initialize { section .noinit };
+keep { section .intvec, section .flash_config };
+place at address mem:0x00000000 { readonly section .intvec };
+place at address mem:0x00000400 { readonly section .flash_config };
+place in ROM_region { readonly };
+place in RAM_region { readwrite, block HEAP };
+place in STACK_region { block CSTACK };

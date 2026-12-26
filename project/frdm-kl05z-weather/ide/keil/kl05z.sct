@@ -1,0 +1,17 @@
+LR_FLASH 0x00000000 0x00008000 {
+    ER_VECTORS 0x00000000 FIXED 0x00000400 {
+        startup_keil.o (.vectors, +First)
+    }
+    ER_FLASH_CONFIG 0x00000400 FIXED 0x00000010 {
+        startup_keil.o (.flash_config, +First)
+    }
+    ER_CODE 0x00000410 0x00007bf0 {
+        *(InRoot$$Sections)
+        .ANY (+RO)
+    }
+    RW_IRAM1 0x1ffffc00 0x00000b00 {
+        .ANY (+RW +ZI)
+    }
+    ARM_LIB_HEAP 0x20000700 EMPTY 0x00000100 { }
+    ARM_LIB_STACK 0x20000c00 EMPTY -0x00000400 { }
+}
